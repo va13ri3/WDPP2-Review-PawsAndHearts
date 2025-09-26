@@ -1,0 +1,117 @@
+a {
+   -webkit-text-fill-color: gray;
+   font-weight: bold;
+}
+
+body .btn-success {
+  background-color: #8f00ff;
+  border-color: #8f00ff;
+}
+
+body .btn-secondary {
+  background-color: white;
+  border-color: white;
+  color: #8f00ff;
+}
+
+.big {
+  width: 200px;
+  height: 50px;
+}
+
+body .btn-primary {
+  background-color: #8f00ff;
+  border-color: white;
+  -webkit-text-fill-color: white;
+}
+
+.cen {
+  padding: 100px 80px;
+  font-size: x-large;
+  text-align: left;
+}
+
+.s {
+    font-size: 4rem;
+    -webkit-text-fill-color: white;
+    text-align: left;
+}
+
+.e {
+   -webkit-text-fill-color: white;
+   text-align: left;
+}
+
+
+.navigation {
+    margin-top: 20px;
+    align-items: center;
+}
+
+.navigation a {
+    text-decoration: none;
+}
+
+.splashscreen {
+    padding: 80px 40px;
+    background-color: #8f00ff;
+    justify-content: center;
+    align-content: left;
+    text-align: center;
+}
+
+.fea {
+  padding: 50px;
+}
+
+.log {
+  padding: 50px;
+}
+
+.ado {
+  padding: 50px;
+}
+
+.conta {
+  padding: 50px;
+}
+
+.center {
+  text-align: center;
+}
+
+.solid-footer {
+    background-color: #3a4a55;
+    color: white; 
+    padding: 20px; 
+    text-align: center; 
+    width: 100%;
+    position: bottom; 
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+i[class*=" fi-bs-"]:before {
+    font-size: 2rem;
+    line-height: 1.6;
+}
+
+i[class*=" fi-sr-"]:before {
+    font-size: 2rem;
+    line-height: 1.6;
+}
+
+
+
+.a {
+  padding: 20px;
+  border-top: 1px solid white;
+}
+
+.k {
+  padding-bottom: 20px;
+}
